@@ -1,20 +1,35 @@
-<style>
-    html, body {
-        background-color: #101512;
-        margin: 0;
-    }
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
 
-    html {
-        visibility: hidden;
-    }
-</style>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-<script>
-    window.addEventListener("load", function () {
-        document.documentElement.style.visibility = "visible";
-    });
+    <meta name="theme-color" content="#101512">
 
-    setTimeout(function () {
-        document.documentElement.style.visibility = "visible";
-    }, 3000);
-</script>
+    <title>Atlantic City</title>
+
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            min-height: 100vh;
+            background-color: #101512;
+        }
+    </style>
+
+    <script>
+        window.location.replace("./portal/portal.html");
+    </script>
+
+    <noscript>
+        <meta http-equiv="refresh"
+              content="0;url=portal/portal.html">
+    </noscript>
+</head>
+
+<body>
+</body>
+</html>
